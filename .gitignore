@@ -94,8 +94,8 @@ pids
 dist
 
 # Gatsby files
-.cache/
-public
+public/.cache
+public/*.tmp
 
 # Storybook build outputs
 .out
