@@ -1,0 +1,8 @@
+export const GOOGLE_DRIVE_CONFIG = {
+  API_KEY: process.env.NEXT_PUBLIC_GOOGLE_DRIVE_API_KEY,
+  FOLDERS: {
+    monte: process.env.NEXT_PUBLIC_GOOGLE_DRIVE_FOLDER_MONTE,
+    padrao: process.env.NEXT_PUBLIC_GOOGLE_DRIVE_FOLDER_PADRAO,
+    exclusiva: process.env.NEXT_PUBLIC_GOOGLE_DRIVE_FOLDER_EXCLUSIVA,
+  }
+}
